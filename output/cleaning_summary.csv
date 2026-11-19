@@ -1,0 +1,10 @@
+File Name,Original Rows,File Duplicates Removed,Missing Label Rows,Final Rows,Features,Classes
+Monday-WorkingHours.pcap_ISCX.csv,529918,26935,0,502983,78,1
+Tuesday-WorkingHours.pcap_ISCX.csv,445909,24065,0,421844,78,3
+Wednesday-workingHours.pcap_ISCX.csv,692703,81909,0,610794,78,6
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,170366,6066,0,164300,78,4
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,35630,0,252972,78,2
+Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,6888,0,184145,78,2
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,72353,0,214114,78,2
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,2633,0,223112,78,2
+COMBINED DATASET,2574264,0,0,2522362,78,15

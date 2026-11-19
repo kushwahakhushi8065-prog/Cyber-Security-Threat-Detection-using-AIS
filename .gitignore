@@ -1,0 +1,47 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Raw dataset
+dataset/
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Ignore all model files by default
+models/*
+
+# Keep only models required by the dashboard
+!models/random_forest_model.pkl
+!models/label_encoder.pkl
+!models/feature_names.pkl
+!models/imputer.pkl
+!models/ais_scaler.pkl
+!models/ais_detection_radius.pkl
+!models/ais_detectors.npy
+
+# Ignore all output files by default
+output/*
+
+# Keep useful reports and visualizations
+!output/model_comparison.csv
+!output/model_comparison.png
+!output/classification_report.csv
+!output/confusion_matrix.csv
+!output/ais_classification_report.csv
+!output/ais_confusion_matrix.csv
+!output/hybrid_classification_report.csv
+!output/hybrid_confusion_matrix.csv
+!output/cleaning_summary.csv
+!output/feature_importance.csv
+!output/sample_test_100.csv
+!output/test_traffic.csv
